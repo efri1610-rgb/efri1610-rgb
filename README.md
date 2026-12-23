@@ -1,46 +1,34 @@
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+## Eva Plana Obispo
+**Especialista en Logística y Retail (+20 años exp.) | Análisis de Datos, BI & Machine Learning**
 
-### Perfil Profesional
+Combino más de dos décadas de experiencia operativa en gestión de cadena de suministro y retail con herramientas de analítica avanzada para transformar datos en decisiones rentables.
 
-Especialista en **operaciones logísticas, control de inventario y retail** con más de dos décadas de experiencia en gestión operativa, transformando procesos de negocio mediante análisis de datos, automatización e inteligencia artificial.
-
-* **Enfoque actual:** Optimización de cadena de suministro, reducción de mermas y modelos predictivos de demanda.
-* **Ubicación:** Cambrils, Tarragona.
-* **Contacto profesional:** [Conectar en LinkedIn](https://linkedin.com)
+* **Ubicación:** Cambrils, Tarragona
+* **LinkedIn:** `https://linkedin.com`
 
 ---
 
 ### Stack Tecnológico
 
-<p align="left">
-  <img src="https://shields.io" alt="Power BI" />
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="SQL" />
-  <img src="https://shields.io" alt="Excel" />
-  <img src="https://shields.io" alt="Scikit-Learn" />
-  <img src="https://shields.io" alt="Hadoop" />
-  <img src="https://shields.io" alt="GCP" />
-</p>
+| Área | Herramientas y Tecnologías |
+| :--- | :--- |
+| **Business Intelligence** | `Power BI` · `DAX` · `Power Query` · `Excel Avanzado` |
+| **Programación & Datos** | `Python` · `SQL` · `Pandas` · `NumPy` · `Scikit-Learn` |
+| **Big Data & Cloud** | `Hadoop` · `Apache Hive` · `MapReduce` · `Google Cloud Dataproc` |
+| **Dominio Funcional** | `Supply Chain` · `Control de Stock` · `Optimización de Mermas` · `KPIs Retail` |
 
 ---
 
-### Métricas e Impacto en Proyectos
+### Proyectos Destacados e Impacto
 
-| Área | Proyecto Destacado | Resultado / Tecnología |
+| Área | Proyecto | Resultado Clave |
 | :--- | :--- | :--- |
-| **Machine Learning** | [Predicción de Demanda Diaria](https://github.com) | Precisión **R² del 92,4%** (Random Forest vs. Regresión Lineal) |
-| **Retail & Stock** | [Control de Stock y Mermas](https://github.com) | Automatización de pedidos con **SQL, Python y Power BI** |
-| **Supply Chain** | [Cadena de Suministro Global](https://github.com) | Detección de cuellos de botella y tiempos de entrega |
-| **Big Data** | [Procesamiento Masivo Retail](https://github.com) | Arquitectura distribuida en **Hadoop, Hive y MapReduce** |
-
----
-
-<div align="center">
-  <img src="https://vercel.app" alt="Lenguajes más usados" />
-</div>
-
+| **Machine Learning** | [Predicción de Demanda Diaria](../reto-4-ia-prediccion-ventas-retail) | Precisión **R² del 92,4%** comparando Random Forest vs. Regresión Lineal |
+| **Retail & Stock** | [Control de Stock y Mermas](../analisis-stock-mermas-retail) | Automatización de pedidos con **SQL, Python y Power BI** |
+| **Supply Chain** | [Cadena de Suministro Global](../reto-2-powerbi-cadena-suministro) | Identificación de cuellos de botella y análisis de tiempos de entrega |
+| **Business Analytics** | [Ventas y Rentabilidad Supermercado](../reto3-business-analytics-supermercado) | Proceso ETL completo y modelado de márgenes por categoría |
+| **Big Data** | [Procesamiento Masivo Retail](../reto-5-bigdata-hadoop-retail) | Clúster en Google Cloud con **Hadoop, Hive y MapReduce** |
+| **Comercio Exterior** | [Mercado de las Especias (1993–2023)](../reto-1-powerbi-mercado-especias) | Análisis histórico de 30 años de operaciones y rentabilidad |
 
 
 
