@@ -27,11 +27,11 @@ Combino más de dos décadas de experiencia operativa en gestión de cadena de s
 
 | Área | Proyecto | Resultado Clave |
 | :--- | :--- | :--- |
-| **Machine Learning** | [Predicción de Demanda Diaria](https://github.com) | Precisión **R² del 92,4%** comparando Random Forest vs. Regresión Lineal |
-| **Retail & Stock** | [Control de Stock y Mermas](https://github.com) | Automatización de pedidos con **SQL, Python y Power BI** |
-| **Supply Chain** | [Cadena de Suministro Global](https://github.com) | Identificación de cuellos de botella y análisis de tiempos de entrega |
-| **Business Analytics** | [Ventas y Rentabilidad Supermercado](https://github.com) | Proceso ETL completo y modelado de márgenes por categoría |
-| **Big Data** | [Procesamiento Masivo Retail](https://github.com) | Clúster en Google Cloud con **Hadoop, Hive y MapReduce** |
-| **Comercio Exterior** | [Mercado de las Especias (1993–2023)](https://github.com) | Análisis histórico de 30 años de operaciones y rentabilidad |
+| **Machine Learning** | [Predicción de Demanda Diaria](https://github.com/efri1610-rgb/reto-4-ia-prediccion-ventas-retail) | Precisión **R² del 92,4%** comparando Random Forest vs. Regresión Lineal |
+| **Retail & Stock** | [Control de Stock y Mermas](https://github.com/efri1610-rgb/analisis-stock-mermas-retail) | Automatización de pedidos con **SQL, Python y Power BI** |
+| **Supply Chain** | [Cadena de Suministro Global](https://github.com/efri1610-rgb/reto-2-powerbi-cadena-suministro) | Identificación de cuellos de botella y análisis de tiempos de entrega |
+| **Business Analytics** | [Ventas y Rentabilidad Supermercado](https://github.com/efri1610-rgb/reto3-business-analytics-supermercado) | Proceso ETL completo y modelado de márgenes por categoría |
+| **Big Data** | [Procesamiento Masivo Retail](https://github.com/efri1610-rgb/reto-5-bigdata-hadoop-retail) | Clúster en Google Cloud con **Hadoop, Hive y MapReduce** |
+| **Comercio Exterior** | [Mercado de las Especias (1993–2023)](https://github.com/efri1610-rgb/reto-1-powerbi-mercado-especias) | Análisis histórico de 30 años de operaciones y rentabilidad |
 
 
