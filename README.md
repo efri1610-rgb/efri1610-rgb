@@ -1,12 +1,14 @@
 
 <img width="1096" height="271" alt="Captura de pantalla 2026-12-23 182617" src="https://github.com/user-attachments/assets/d1c935dd-eded-4bf3-b1d6-180b77fa83e0" />
+
 ## Eva Plana Obispo
+
 **Especialista en Logística y Retail (+20 años exp.) | Análisis de Datos, BI & Machine Learning**
 
 Combino más de dos décadas de experiencia operativa en gestión de cadena de suministro y retail con herramientas de analítica avanzada para transformar datos en decisiones rentables.
 
 * **Ubicación:** Cambrils, Tarragona
-* **LinkedIn:** `https://linkedin.com`
+* **LinkedIn:** [www.linkedin.com/in/eva-plana-obispo](www.linkedin.com/in/eva-plana-obispo)
 
 ---
 
