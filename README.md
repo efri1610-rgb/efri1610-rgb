@@ -41,3 +41,4 @@ Especialista en **operaciones logísticas, control de inventario y retail** con 
   <img src="https://vercel.app" alt="Lenguajes más usados" />
 </div>
 
+
