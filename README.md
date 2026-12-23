@@ -42,3 +42,4 @@ Especialista en **operaciones logísticas, control de inventario y retail** con 
 </div>
 
 
+
