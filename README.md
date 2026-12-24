@@ -21,6 +21,7 @@ Combino más de dos décadas de experiencia operativa en gestión de cadena de s
 | **Big Data & Cloud** | `Hadoop` · `Apache Hive` · `MapReduce` · `Google Cloud Dataproc` |
 | **Dominio Funcional** | `Supply Chain` · `Control de Stock` · `Optimización de Mermas` · `KPIs Retail` |
 
+
 ---
 
 ### Proyectos Destacados e Impacto
@@ -33,5 +34,6 @@ Combino más de dos décadas de experiencia operativa en gestión de cadena de s
 | **Business Analytics** | [Ventas y Rentabilidad Supermercado](https://github.com/efri1610-rgb/reto3-business-analytics-supermercado) | Proceso ETL completo y modelado de márgenes por categoría |
 | **Big Data** | [Procesamiento Masivo Retail](https://github.com/efri1610-rgb/reto-5-bigdata-hadoop-retail) | Clúster en Google Cloud con **Hadoop, Hive y MapReduce** |
 | **Comercio Exterior** | [Mercado de las Especias (1993–2023)](https://github.com/efri1610-rgb/reto-1-powerbi-mercado-especias) | Análisis histórico de 30 años de operaciones y rentabilidad |
+| **Open Data & BI** | [Mercado de las Especias (Open Data)](https://github.com/efri1610-rgb/reto-6-opendata-mercado-especias)) | Integración de datos del Banco Mundial y ajuste per cápita en **Power BI** |
 
 
