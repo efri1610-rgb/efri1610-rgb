@@ -7,8 +7,8 @@
 Combino más de dos décadas de experiencia operativa en gestión de cadena de suministro y retail con herramientas de analítica avanzada para transformar datos en decisiones rentables.
 
 * **Ubicación:** Cambrils, Tarragona
-* **LinkedIn:** [linkedin.com/in/eva-plana-obispo](https://linkedin.com)
-* **Portafolio Web:** [efri1610-rgb.github.io](https://github.io)
+* **LinkedIn:** [linkedin.com/in/eva-plana-obispo](https://www.linkedin.com/in/eva-plana-obispo)
+* **Portafolio Web:** [efri1610-rgb.github.io](https://efri1610-rgb.github.io/)
 
 ---
 
