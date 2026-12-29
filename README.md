@@ -36,5 +36,7 @@ Combino más de dos décadas de experiencia operativa en gestión de cadena de s
 | **Comercio Exterior** | [Mercado de las Especias (1993–2023)](https://github.com/efri1610-rgb/reto-1-powerbi-mercado-especias) | Análisis histórico de 30 años de operaciones y rentabilidad |
 | **Open Data & BI** | [Mercado de las Especias (Open Data)](https://github.com/efri1610-rgb/reto-6-opendata-mercado-especias) | Integración de datos del Banco Mundial y ajuste per cápita en **Power BI** |
 | **Data Engineering & BI** | [Pipeline ETL End-to-End y Análisis de Stocks](https://github.com/efri1610-rgb/reto-7-etl-hevo-neon-powerbi) | Orquestación automatizada en **Hevo Data**, carga en **Neon (PostgreSQL)** y análisis de inventarios vs. PIB en **Power BI** |
+| **Data Mining & ML** | [Segmentación y Clasificación en Supermercados](https://github.com/efri1610-rgb/reto-8-datamining-supermercado) | Segmentación con **K-Means**, **Árbol de Decisión (87,5% exactitud)** y **Regresión Lineal (R² 90,4%)** en Python |
+
 
 
