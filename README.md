@@ -38,5 +38,7 @@ Combino más de dos décadas de experiencia operativa en gestión de cadena de s
 | **Data Engineering & BI** | [Pipeline ETL End-to-End y Análisis de Stocks](https://github.com/efri1610-rgb/reto-7-etl-hevo-neon-powerbi) | Orquestación automatizada en **Hevo Data**, carga en **Neon (PostgreSQL)** y análisis de inventarios vs. PIB en **Power BI** |
 | **Data Mining & ML** | [Segmentación y Clasificación en Supermercados](https://github.com/efri1610-rgb/reto-8-datamining-supermercado) | Segmentación con **K-Means**, **Árbol de Decisión (87,5% exactitud)** y **Regresión Lineal (R² 90,4%)** en Python |
 
+| **Business Analytics & ML** | [Optimización Logística y Rentabilidad Global](https://github.com/efri1610-rgb/reto9-business-analytics-supply-chain) | Predicción de retrasos (**Random Forest, AUC 0,825**) y segmentación **K-Means** con **Python y Power BI** |
+
 
 
